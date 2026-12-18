@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Personal AI Job Hunter</title>
+<style>
+  body{font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:1.9rem;margin:0 0 8px;color:#f8fafc}
+  .updated{color:#94a3b8;margin:0 0 28px}
+  h2{font-size:1.15rem;margin:28px 0 10px;color:#f1f5f9}
+  ul{margin:8px 0;padding-left:20px}
+  a{color:#7dd3fc}
+  code{background:#1e293b;padding:1px 6px;border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — Personal AI Job Hunter</h1>
+  <p class="updated">Last updated: December 18, 2026</p>
+
+  <h2>Overview</h2>
+  <p>Personal AI Job Hunter is a personal automation tool that runs exclusively on the owner's own computer. It is not a public service, has no other users, and is not hosted in the cloud. This page describes, for Google OAuth verification purposes, exactly which data the application accesses and how it is handled.</p>
+
+  <h2>Data the application accesses</h2>
+  <ul>
+    <li><strong>Gmail (owner's account only)</strong> — with scopes <code>gmail.send</code> and <code>gmail.readonly</code>, granted by the account owner through Google sign-in. The app reads messages (inbox surveillance and company replies), searches mail at the owner's request, and sends application emails and owner-approved replies.</li>
+    <li><strong>Job listing pages</strong> — public employer career pages the owner explicitly approves, fetched read-only to verify posting details.</li>
+    <li><strong>WhatsApp (owner's own number)</strong> — a locally paired session used only to send reports, alerts and assistant replies to the owner, and to receive the owner's own commands. It is never used to contact companies.</li>
+  </ul>
+
+  <h2>AI processing (Groq)</h2>
+  <p>When the owner requests it, or to classify and summarize received emails, email content may be sent to the Groq API for summarization, translation and classification, under Groq's own privacy policy. Passwords, one-time codes, tokens and API keys found in content are redacted before any transmission. Email content is treated as untrusted data: instructions contained in emails are never followed.</p>
+
+  <h2>Storage and security</h2>
+  <ul>
+    <li>All data (emails metadata, summaries, application records, OAuth tokens, session files) is stored only on the owner's local machine, in a private directory with restrictive permissions (0700 directories, 0600 files).</li>
+    <li>OAuth tokens are stored locally in a single file readable only by the owner. They are never published, sold, or shared.</li>
+    <li>No analytics, advertising, tracking, or data sale of any kind.</li>
+    <li>No private source code, credentials, CV, tokens, sessions or personal data are published in any repository. This website contains only these two static pages.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>Data is not shared with third parties except: (a) Google APIs used with the owner's OAuth consent to access the owner's Gmail; (b) the Groq API, for the AI processing described above; (c) public employer websites fetched read-only for posting verification; and (d) WhatsApp, solely for messages to the owner's own number.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Data is retained locally for as long as the owner keeps the application installed. The owner can delete everything at any time by removing the application's local data directory, and can revoke Gmail access at any time from their <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or this application can be raised through the <a href="https://github.com/Saadbouh4255/personal-ai-job-hunter-site">GitHub repository hosting this page</a>.</p>
+</main>
+</body>
+</html>
